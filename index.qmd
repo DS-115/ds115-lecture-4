@@ -1,0 +1,24 @@
+---
+title: "Lecture 4: Academic Pathways"
+subtitle: "DS 115: Exploring Data Science · Lecture 4 of 6"
+---
+
+## About this lecture
+
+Academic pathways into the field: the Data Science program, its core courses and how they overlap with related programs, plus MAP/MyMAP, advising, and where to start if you are still deciding.
+
+**[Open the lecture slides →](slides/day4.html)**
+
+## Materials
+
+- [Standalone slide deck (browser copy)](day4-slides.html) — arrow keys advance slides, `S` opens presenter notes.
+- [Slide deck (PDF)](day4-slides.pdf)
+- [Teaching guide](day4-teaching-guide.html) — timing, activity guidance, and answer keys.
+
+## In the course
+
+**DS 115: Exploring Data Science** is a six-lecture course. This is Lecture 4 of 6.
+
+- [DS 115 course home](https://DS-115.github.io/ds115/)
+- Previous: [Lecture 3 — Data Science in the Workplace](https://DS-115.github.io/ds115-lecture-3/)
+- Next: [Lecture 5 — Building Your BYU Experience](https://DS-115.github.io/ds115-lecture-5/)

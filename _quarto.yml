@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - slides/day4.qmd
+  resources:
+    - .nojekyll
+    - day4-slides.html
+    - day4-slides.pdf
+    - day4-teaching-guide.html
+
+website:
+  title: "DS 115: Exploring Data Science"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: slides/day4.qmd
+        text: Lecture slides
+      - href: day4-teaching-guide.html
+        text: Teaching guide
+    right:
+      - href: https://DS-115.github.io/ds115/
+        text: "DS 115 course home"
